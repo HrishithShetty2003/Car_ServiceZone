@@ -1,0 +1,41 @@
+{
+  "summary": "Frontend-only verification for Hero animated SVG car + live slot badge + Journey scrollytelling (replacement of 9-card grid). All 14 critical checks PASS on both desktop (1920x1080) and mobile (390x844). Backend skipped per request.",
+  "passed": [
+    "Hero animated car: data-testid=hero-car-animated exists, contains inline <svg> (no <img>), has 21 <circle> elements (wheels + droplets)",
+    "Motion verified: inline group transforms change between two 2.2s-apart samples (explode cycle is animating)",
+    "Hero desktop layout: headline right-edge=1042px ends BEFORE car left-edge=1082px at 1920px viewport — no horizontal overlap (h1 col-span-7, car col-span-5 grid)",
+    "Live slot badge: data-testid=hero-slot-badge text is 'Next available slot: Today, 2:30 PM 3 bays open' — contains label + dynamic time (Today, H:MM AM/PM) + '3 bays open'",
+    "Services section replaced: data-testid=services-section has id='journey'; ZERO data-testid=service-card-* elements remain (old 9-card grid fully removed)",
+    "5 journey stages present: journey-stage-wash, -polish, -repaint, -wax, -wheels",
+    "Sticky visual: data-testid=journey-stage-visual present; bounding-rect.top stays in [96, 147] range (sticky top-24 = 96px) while scrolling through all 5 stages",
+    "Stage activation: scrolling each stage into view correctly updates data-active-stage attr on visual to {wash,polish,repaint,wax,wheels} — IntersectionObserver works",
+    "Journey closing CTA: data-testid=journey-cta href='#booking'",
+    "Mobile (390x844): hero stacks vertically — h1 ends at y=303, car starts at y=776 (no overlap, fully below)",
+    "Mobile slot badge visible and wraps gracefully",
+    "Mobile inline car previews: each of the 5 journey-stage-* contains its own inline <svg> preview (lg:hidden block renders correctly)"
+  ],
+  "failed": [],
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": [
+      {"screen": "Hero (wash stage / CarSVG)", "issues": ["Console emits ~55 warnings: '<circle> attribute cy: Expected length, \"undefined\"'. Caused by framer-motion animating the SVG `cy` attribute on water-droplet circles in CarSVG.jsx lines 145-157 (motion.circle with animate={{ cy: [70, 240] }}). Non-blocking visually but pollutes console. Fix: animate via `style={{ y }}` or use a transform/translate instead of animating the raw SVG `cy` attribute, OR set initial={{ cy: 70 }} so the starting value is defined."]}
+    ]
+  },
+  "test_report_links": [],
+  "action_items": [
+    "Optional: silence console warnings by switching CarSVG water-droplet motion.circle from `animate={{ cy: [...] }}` to using `initial={{ cy: 70 }}` or animate translate-y via style instead of raw cy attribute (CarSVG.jsx ~L145-157)."
+  ],
+  "critical_code_review_comments": [
+    "CarSVG.jsx L154: motion.circle animates raw SVG attribute `cy` without an initial value — framer-motion logs 'Expected length, undefined' on first frame for each of 8 droplets (×7 stages re-render = ~55 warnings). Add initial={{ cy: 70 }} or animate y via transform.",
+    "Services.jsx IntersectionObserver thresholds [0.45, 0.6, 0.75] combined with rootMargin '-15% 0px -25% 0px' work correctly on 1080p; verified all 5 stages activate. No code change needed.",
+    "Landing.jsx correctly uses overflow-x-clip (not hidden) — sticky position works as expected on lg+."
+  ],
+  "updated_files": [],
+  "success_rate": {"backend": "n/a (skipped)", "frontend": "100% (14/14 critical checks pass)"},
+  "seed_data_creation": "none",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Hero animated car, live slot badge, and 5-stage scrollytelling journey are fully working on both desktop and mobile. Old 9-card services grid is fully removed. Only outstanding item is a cosmetic framer-motion console warning about animating raw SVG `cy` attribute on water droplets (CarSVG.jsx L145-157). Backend booking POST/GET was already validated in iteration_1 at 100% and was not retested per request scope."
+}

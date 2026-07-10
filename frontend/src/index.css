@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Manrope:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --sz-bg: #0A0A0A;
+    --sz-surface: #141414;
+    --sz-accent: #FF5E00;
+    --sz-accent-hover: #E65500;
+    --sz-text: #FFFFFF;
+    --sz-muted: #A1A1AA;
+    --sz-border: rgba(255, 255, 255, 0.08);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--sz-bg);
+    color: var(--sz-text);
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+    background: var(--sz-accent);
+    color: #0A0A0A;
+}
+
+.font-display {
+    font-family: 'Outfit', sans-serif;
+}
+
+.font-body {
+    font-family: 'Manrope', sans-serif;
+}
+
+@layer base {
+    :root {
+        --background: 0 0% 3.9%;
+        --foreground: 0 0% 98%;
+        --card: 0 0% 7.8%;
+        --card-foreground: 0 0% 98%;
+        --popover: 0 0% 7.8%;
+        --popover-foreground: 0 0% 98%;
+        --primary: 22 100% 50%;
+        --primary-foreground: 0 0% 98%;
+        --secondary: 0 0% 12%;
+        --secondary-foreground: 0 0% 98%;
+        --muted: 0 0% 14.9%;
+        --muted-foreground: 240 4% 64%;
+        --accent: 22 100% 50%;
+        --accent-foreground: 0 0% 9%;
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 0 0% 14.9%;
+        --input: 0 0% 14.9%;
+        --ring: 22 100% 50%;
+        --radius: 0.75rem;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+}
+
+/* ============ Custom Animations ============ */
+@keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+.animate-spin-slow {
+    animation: spin-slow 4s linear infinite;
+}
+
+@keyframes float-y {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+.animate-float {
+    animation: float-y 4s ease-in-out infinite;
+}
+
+@keyframes drive-in {
+    from { transform: translateX(40%); opacity: 0; }
+    to   { transform: translateX(0);     opacity: 1; }
+}
+.animate-drive-in {
+    animation: drive-in 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes drop {
+    0%   { transform: translateY(-20px); opacity: 0; }
+    40%  { opacity: 1; }
+    100% { transform: translateY(40px);  opacity: 0; }
+}
+.animate-drop {
+    animation: drop 1.6s ease-in infinite;
+}
+
+@keyframes sparkle {
+    0%, 100% { opacity: 0; transform: scale(0.5); }
+    50%      { opacity: 1; transform: scale(1.2); }
+}
+.animate-sparkle {
+    animation: sparkle 1.8s ease-in-out infinite;
+}
+
+@keyframes paint-sweep {
+    0%   { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+.animate-paint {
+    animation: paint-sweep 2.2s ease-in-out infinite;
+}
+
+/* Accent glow */
+.accent-glow {
+    box-shadow: 0 0 25px rgba(255, 94, 0, 0.45), 0 0 60px rgba(255, 94, 0, 0.15);
+}
+.accent-glow:hover {
+    box-shadow: 0 0 35px rgba(255, 94, 0, 0.65), 0 0 90px rgba(255, 94, 0, 0.25);
+}
+
+/* Hero fade to bottom */
+.hero-fade-bottom {
+    -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+}
+
+/* Noise texture overlay */
+.noise::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.04;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Hide scrollbar in horizontal lists */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }

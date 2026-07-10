@@ -1,0 +1,115 @@
+{
+  "theme_and_archetype": {
+    "domain": "Automotive / Car Service",
+    "theme": "DARK",
+    "archetype": "Performance Pro",
+    "vibe": "Confident, energetic, trustworthy, premium, high-energy"
+  },
+  "color_palette": {
+    "background_base": "#0A0A0A",
+    "background_surface": "#141414",
+    "background_glass": "rgba(255, 255, 255, 0.03)",
+    "accent_primary": "#FF5E00",
+    "accent_hover": "#E65500",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "border_light": "rgba(255, 255, 255, 0.1)",
+    "gradient_hero": "linear-gradient(to bottom, rgba(10,10,10,0.3) 0%, rgba(10,10,10,1) 100%)"
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Manrope",
+    "rules": {
+      "h1": "text-5xl md:text-6xl+ font-bold tracking-tighter uppercase",
+      "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+      "h3": "text-xl md:text-2xl font-medium",
+      "body": "text-base md:text-lg text-gray-400 leading-relaxed",
+      "button": "text-sm font-bold tracking-[0.1em] uppercase"
+    }
+  },
+  "spacing_and_layout": {
+    "section_padding": "py-24 md:py-32",
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "grid_services": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8",
+    "border_radius": "rounded-2xl"
+  },
+  "surface_strategies": {
+    "navbar": "Glassmorphism: backdrop-blur-xl bg-[#0A0A0A]/70 border-b border-white/10 sticky top-0 z-50",
+    "service_cards": "Glassmorphism: bg-white/[0.02] border border-white/5 hover:border-[#FF5E00]/50 hover:bg-white/[0.04] transition-all duration-300",
+    "buttons": "Solid Electric Orange (#FF5E00) with subtle glow drop-shadow-[0_0_15px_rgba(255,94,0,0.4)] hover:shadow-[0_0_25px_rgba(255,94,0,0.6)] text-white"
+  },
+  "components_strategy": {
+    "hero_section": {
+      "layout": "Min-height 90vh, content centered vertically, large car image overlapping the bottom.",
+      "animation": "Car image slides in from the right (drive-in effect) with framer-motion, wheels could have a subtle rotate animation.",
+      "overlay": "Dark gradient overlay from bottom to blend the car into the next section."
+    },
+    "services_section": {
+      "style": "3-column grid of glass cards.",
+      "icons": "Use lucide-react icons (Droplets, Wrench, Sparkles, etc.) with Electric Orange color and drop shadow.",
+      "interaction": "Cards lift up (-translate-y-2) on hover."
+    },
+    "why_choose_us": {
+      "stats": "Large bold numbers (e.g., 5000+, 10+, 99%). Use framer-motion for count-up animation when in view."
+    },
+    "before_after_slider": {
+      "implementation": "Use a custom slider component. Since identical before/after images are hard to source dynamically, use the provided 'shiny car' image. For the 'before' half, apply a CSS filter (grayscale(80%) sepia(40%) contrast(80%) blur(1px)) to simulate a dull/dirty state. The slider thumb should be an Electric Orange vertical line with a drag handle."
+    },
+    "testimonials": {
+      "style": "Carousel or grid of review cards.",
+      "content": "Use provided Indian portrait images. Emphasize localized text (e.g., 'Mangaluru', 'Best service in town')."
+    },
+    "booking_form": {
+      "style": "Dark inputs with white/10 borders, focus rings in Electric Orange.",
+      "fields": "Name, Phone, Vehicle Type (Select), Service Type (Select), Date."
+    },
+    "footer": {
+      "style": "Deep background, large logo, address layout, and social links.",
+      "content": "Service zone, Boloor, Sulthan Bathery Rd, near sesma river view, Mangaluru, Karnataka 575006, phone 09731926958."
+    }
+  },
+  "animation_rules": {
+    "scroll_reveal": "Use framer-motion whileInView to fade up elements (opacity: 0 to 1, y: 20 to 0).",
+    "car_bounce": "Subtle floating animation for the hero car (y: [-5, 5] repeating) after drive-in.",
+    "hover_states": "All buttons and cards must have distinct hover states with transition-colors and transform."
+  },
+  "media_urls": {
+    "hero_car": {
+      "url": "https://images.pexels.com/photos/33345481/pexels-photo-33345481.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Side profile of a luxury sports car on a dark background. Use object-cover and mask-image to fade the bottom into the background."
+    },
+    "detailing_action": {
+      "url": "https://images.unsplash.com/photo-1620584898989-d39f7f9ed1b7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwzfHxjYXIlMjBkZXRhaWxpbmclMjBjbGVhbmluZyUyMGJlZm9yZSUyMGFmdGVyfGVufDB8fHx8MTc4MjgyMjgxMnww&ixlib=rb-4.1.0&q=85",
+      "description": "Action shot of car polishing, suitable for background textures or service highlights."
+    },
+    "before_after_base": {
+      "url": "https://images.unsplash.com/photo-1600674129275-130fd7ae0927?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwxfHxzaGlueSUyMGNhciUyMGNsb3NlJTIwdXB8ZW58MHx8fHwxNzgyODIyODM0fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Base image for the Before/After slider. Apply CSS filters for the 'Before' state."
+    },
+    "testimonials": [
+      {
+        "url": "https://images.pexels.com/photos/34770131/pexels-photo-34770131.jpeg",
+        "description": "Testimonial Avatar 1"
+      },
+      {
+        "url": "https://images.pexels.com/photos/28945957/pexels-photo-28945957.jpeg",
+        "description": "Testimonial Avatar 2"
+      },
+      {
+        "url": "https://images.pexels.com/photos/7485047/pexels-photo-7485047.jpeg",
+        "description": "Testimonial Avatar 3"
+      }
+    ]
+  },
+  "testing_attributes": {
+    "instructions": "Ensure all interactive elements (buttons, form inputs, slider handles, carousel controls) include data-testid attributes (e.g., data-testid='hero-cta-button')."
+  },
+  "instructions_to_main_agent": [
+    "Install required dependencies: framer-motion, lucide-react.",
+    "Import Google Fonts 'Outfit' and 'Manrope' in index.html or global css.",
+    "Implement the 'Before/After' slider using a single image, duplicating it, and applying a CSS filter (e.g. grayscale and lower contrast) to one layer, using clip-path for the sliding reveal.",
+    "Ensure all backgrounds use the deep dark palette (#0A0A0A, #141414) and avoid pure black or bright white backgrounds.",
+    "For the hero car image, try to position it to look like it's driving in or resting on the bottom of the hero section. Use a CSS linear-gradient at the bottom to blend any harsh edges into the #0A0A0A background.",
+    "Use framer-motion heavily for smooth entrance animations on scroll, especially the staggered entry of the service cards."
+  ]
+}
