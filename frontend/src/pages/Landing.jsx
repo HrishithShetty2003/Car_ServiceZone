@@ -7,6 +7,7 @@ import BeforeAfter from "@/components/sections/BeforeAfter";
 import Testimonials from "@/components/sections/Testimonials";
 import Booking from "@/components/sections/Booking";
 import Footer from "@/components/sections/Footer";
+import Gallery from "@/components/sections/Gallery";
 
 export default function Landing() {
   return (
@@ -14,9 +15,10 @@ export default function Landing() {
       <Navbar />
       <Hero />
       {/* <Services /> */}
-      <ServicesGrid />
       <WhyChooseUs />
+      <ServicesGrid />
       <BeforeAfter />
+      <Gallery />
       <Testimonials />
       <Booking />
       <Footer />

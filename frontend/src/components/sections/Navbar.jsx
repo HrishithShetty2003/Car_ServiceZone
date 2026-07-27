@@ -2,9 +2,9 @@ import { useEffect, useState } from "react";
 import { Menu, X, Phone } from "lucide-react";
 
 const links = [
-  { href: "#journey", label: "Journey" },
-  { href: "#services-detail", label: "Services" },
   { href: "#why", label: "Why Us" },
+  { href: "#services-detail", label: "Services" },
+  {href:"#quality", label: "Quality"},
   { href: "#gallery", label: "Gallery" },
   { href: "#testimonials", label: "Reviews" },
   { href: "#booking", label: "Book" },
