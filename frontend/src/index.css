@@ -7,8 +7,8 @@
 :root {
     --sz-bg: #0A0A0A;
     --sz-surface: #141414;
-    --sz-accent: #FF5E00;
-    --sz-accent-hover: #E65500;
+    --sz-accent: #E61300;
+    --sz-accent-hover: #C31000;
     --sz-text: #FFFFFF;
     --sz-muted: #A1A1AA;
     --sz-border: rgba(255, 255, 255, 0.08);
@@ -16,6 +16,12 @@
 
 html {
     scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+    html {
+        scroll-behavior: auto;
+    }
 }
 
 body {
@@ -48,19 +54,19 @@ body {
         --card-foreground: 0 0% 98%;
         --popover: 0 0% 7.8%;
         --popover-foreground: 0 0% 98%;
-        --primary: 22 100% 50%;
+        --primary: 5 100% 45%;
         --primary-foreground: 0 0% 98%;
         --secondary: 0 0% 12%;
         --secondary-foreground: 0 0% 98%;
         --muted: 0 0% 14.9%;
         --muted-foreground: 240 4% 64%;
-        --accent: 22 100% 50%;
+        --accent: 5 100% 45%;
         --accent-foreground: 0 0% 9%;
         --destructive: 0 84% 60%;
         --destructive-foreground: 0 0% 98%;
         --border: 0 0% 14.9%;
         --input: 0 0% 14.9%;
-        --ring: 22 100% 50%;
+        --ring: 5 100% 45%;
         --radius: 0.75rem;
     }
 }
@@ -126,10 +132,10 @@ body {
 
 /* Accent glow */
 .accent-glow {
-    box-shadow: 0 0 25px rgba(255, 94, 0, 0.45), 0 0 60px rgba(255, 94, 0, 0.15);
+    box-shadow: 0 0 25px rgba(230, 19, 0, 0.45), 0 0 60px rgba(230, 19, 0, 0.15);
 }
 .accent-glow:hover {
-    box-shadow: 0 0 35px rgba(255, 94, 0, 0.65), 0 0 90px rgba(255, 94, 0, 0.25);
+    box-shadow: 0 0 35px rgba(230, 19, 0, 0.65), 0 0 90px rgba(230, 19, 0, 0.25);
 }
 
 /* Hero fade to bottom */
@@ -146,6 +152,12 @@ body {
     pointer-events: none;
     opacity: 0.04;
     background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@media (max-width: 768px) {
+    .noise::before {
+        display: none; /* feTurbulence is too expensive/buggy on mobile GPUs */
+    }
 }
 
 /* Hide scrollbar in horizontal lists */

@@ -71,7 +71,7 @@ export default function MuscleCarExplode({ src = DEFAULT_SRC, className = "" }) 
         className="absolute inset-0 -z-10 blur-3xl"
         style={{
           background:
-            "radial-gradient(ellipse at 50% 55%, rgba(255,94,0,0.35) 0%, rgba(255,94,0,0.05) 40%, transparent 70%)",
+            "radial-gradient(ellipse at 50% 55%, rgba(230, 19, 0,0.35) 0%, rgba(230, 19, 0,0.05) 40%, transparent 70%)",
         }}
       />
 
@@ -80,7 +80,7 @@ export default function MuscleCarExplode({ src = DEFAULT_SRC, className = "" }) 
         <motion.svg
           viewBox="0 0 200 200"
           className="absolute inset-0 w-full h-full"
-          style={{ filter: "drop-shadow(0 0 6px rgba(255,94,0,0.2))" }}
+          style={{ filter: "drop-shadow(0 0 6px rgba(230, 19, 0,0.2))" }}
           animate={{ rotate: 360 }}
           transition={{ duration: 90, ease: "linear", repeat: Infinity }}
         >
@@ -92,7 +92,7 @@ export default function MuscleCarExplode({ src = DEFAULT_SRC, className = "" }) 
               y1={t.y1}
               x2={t.x2}
               y2={t.y2}
-              stroke={t.redline ? "#FF5E00" : "rgba(255,255,255,0.25)"}
+              stroke={t.redline ? "#E61300" : "rgba(255,255,255,0.25)"}
               strokeWidth={t.major ? 1.6 : 0.8}
               strokeLinecap="round"
             />
@@ -107,9 +107,9 @@ export default function MuscleCarExplode({ src = DEFAULT_SRC, className = "" }) 
         >
           <div
             className="absolute left-1/2 top-1/2 w-[2px] h-[36%] -translate-x-1/2 -translate-y-full origin-bottom rounded-full"
-            style={{ background: "linear-gradient(to top, #FF5E00, rgba(255,94,0,0))" }}
+            style={{ background: "linear-gradient(to top, #E61300, rgba(230, 19, 0,0))" }}
           />
-          <div className="absolute left-1/2 top-1/2 w-2 h-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#FF5E00]" />
+          <div className="absolute left-1/2 top-1/2 w-2 h-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#E61300]" />
         </motion.div>
 
         {/* thin glass ring */}
@@ -186,7 +186,7 @@ export default function MuscleCarExplode({ src = DEFAULT_SRC, className = "" }) 
                 width: sp.size,
                 height: sp.size,
                 transform: "translate(-50%, -50%)",
-                boxShadow: "0 0 6px 2px rgba(255,94,0,0.6)",
+                boxShadow: "0 0 6px 2px rgba(230, 19, 0,0.6)",
               }}
               initial={{ opacity: 0, scale: 0.6 }}
               animate={{ opacity: [0, 1, 0], scale: [0.6, 1.2, 0.6] }}

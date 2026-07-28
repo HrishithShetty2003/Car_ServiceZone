@@ -4,7 +4,7 @@ import { Quote, ChevronLeft, ChevronRight, Star } from "lucide-react";
 
 const reviews = [
   {
-    name: "Rohan Shenoy",
+    name: "Rohan Kumar",
     role: "Honda City Owner · Mangaluru",
     img: "https://images.pexels.com/photos/34770131/pexels-photo-34770131.jpeg",
     rating: 5,
@@ -12,7 +12,7 @@ const reviews = [
       "Took my 4-year-old City for a full detail. Came back looking like it just rolled out of the showroom. The team at Boloor genuinely cares about the work.",
   },
   {
-    name: "Priya Kamath",
+    name: "Prajwal Kamath",
     role: "Hyundai Creta Owner · Kankanady",
     img: "https://images.pexels.com/photos/28945957/pexels-photo-28945957.jpeg",
     rating: 5,
@@ -20,7 +20,7 @@ const reviews = [
       "Upholstery cleaning was unreal. Three years of school-run snack stains gone. Honest pricing, no upsell drama. Booking my next visit already.",
   },
   {
-    name: "Arjun Pai",
+    name: "Shreenidhi Rai",
     role: "Mahindra Thar Owner · Bejai",
     img: "https://images.pexels.com/photos/7485047/pexels-photo-7485047.jpeg",
     rating: 5,
@@ -48,11 +48,11 @@ export default function Testimonials() {
           transition={{ duration: 0.6 }}
           className="mb-14 text-center"
         >
-          <span className="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#FF5E00]">
+          <span className="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#E61300]">
             What drivers say
           </span>
           <h2 className="mt-3 font-display text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter uppercase">
-            Trusted across <span className="text-[#FF5E00]">Mangaluru</span>
+            Trusted across <span className="text-[#E61300]">Mangaluru</span>
           </h2>
         </motion.div>
 
@@ -65,7 +65,7 @@ export default function Testimonials() {
             className="p-8 md:p-12 rounded-2xl bg-white/[0.02] border border-white/5"
             data-testid={`testimonial-card-${i}`}
           >
-            <Quote className="w-10 h-10 text-[#FF5E00]/60 mb-6" />
+            <Quote className="w-10 h-10 text-[#E61300]/60 mb-6" />
             <p className="font-display text-xl md:text-2xl lg:text-3xl font-medium leading-snug tracking-tight">
               "{reviews[i].text}"
             </p>
@@ -73,7 +73,7 @@ export default function Testimonials() {
               <img
                 src={reviews[i].img}
                 alt={reviews[i].name}
-                className="w-14 h-14 rounded-full object-cover border-2 border-[#FF5E00]/40"
+                className="w-14 h-14 rounded-full object-cover border-2 border-[#E61300]/40"
               />
               <div>
                 <div className="font-display font-semibold text-lg">{reviews[i].name}</div>
@@ -82,7 +82,7 @@ export default function Testimonials() {
                 </div>
                 <div className="flex gap-0.5 mt-1.5">
                   {Array.from({ length: reviews[i].rating }).map((_, k) => (
-                    <Star key={k} className="w-3.5 h-3.5 fill-[#FF5E00] text-[#FF5E00]" />
+                    <Star key={k} className="w-3.5 h-3.5 fill-[#E61300] text-[#E61300]" />
                   ))}
                 </div>
               </div>
@@ -93,7 +93,7 @@ export default function Testimonials() {
             <button
               onClick={prev}
               data-testid="testimonial-prev"
-              className="w-11 h-11 rounded-full border border-white/10 hover:border-[#FF5E00] hover:bg-[#FF5E00]/10 flex items-center justify-center transition-colors"
+              className="w-11 h-11 rounded-full border border-white/10 hover:border-[#E61300] hover:bg-[#E61300]/10 flex items-center justify-center transition-colors"
               aria-label="Previous"
             >
               <ChevronLeft className="w-5 h-5" />
@@ -105,7 +105,7 @@ export default function Testimonials() {
                   onClick={() => setI(k)}
                   data-testid={`testimonial-dot-${k}`}
                   className={`h-1.5 rounded-full transition-all ${
-                    k === i ? "w-8 bg-[#FF5E00]" : "w-1.5 bg-white/20"
+                    k === i ? "w-8 bg-[#E61300]" : "w-1.5 bg-white/20"
                   }`}
                   aria-label={`Go to slide ${k + 1}`}
                 />
@@ -114,7 +114,7 @@ export default function Testimonials() {
             <button
               onClick={next}
               data-testid="testimonial-next"
-              className="w-11 h-11 rounded-full border border-white/10 hover:border-[#FF5E00] hover:bg-[#FF5E00]/10 flex items-center justify-center transition-colors"
+              className="w-11 h-11 rounded-full border border-white/10 hover:border-[#E61300] hover:bg-[#E61300]/10 flex items-center justify-center transition-colors"
               aria-label="Next"
             >
               <ChevronRight className="w-5 h-5" />

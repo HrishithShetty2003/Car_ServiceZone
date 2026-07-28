@@ -27,15 +27,15 @@ export default function Gallery() {
           className="flex items-end justify-between flex-wrap gap-6 mb-10"
         >
           <div>
-            <span className="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#FF5E00]">
-              03 — Gallery
-            </span>
+            {/* <span className="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#E61300]">
+              Gallery
+            </span> */}
             <h2 className="mt-3 font-display text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter uppercase">
-              Inside the <span className="text-[#FF5E00]">studio.</span>
+              Inside the <span className="text-[#E61300]">studio.</span>
             </h2>
           </div>
           <p className="max-w-md text-zinc-400 text-base md:text-lg">
-            A peek at recent work. New photos added every week — follow along or come see it in person.
+            Snippets of how the magic actually happens🪄<br/>  Follow along or come see it in person😊
           </p>
         </motion.div>
 
@@ -48,7 +48,7 @@ export default function Gallery() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.6, delay: i * 0.08 }}
-              className={`group relative overflow-hidden rounded-2xl bg-white/[0.02] border border-white/5 transition-colors duration-300 hover:border-[#FF5E00]/50 ${s.span}`}
+              className={`group relative overflow-hidden rounded-2xl bg-white/[0.02] border border-white/5 transition-colors duration-300 hover:border-[#E61300]/50 ${s.span}`}
             >
               <img
                 src={s.src}
@@ -57,7 +57,7 @@ export default function Gallery() {
                 className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition duration-300" />
-              <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur border border-white/10 text-[10px] tracking-[0.18em] uppercase font-bold text-[#FF5E00]">
+              <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur border border-white/10 text-[10px] tracking-[0.18em] uppercase font-bold text-[#E61300]">
                 0{i + 1}
               </span>
               <span className="absolute bottom-3 left-3 text-xs text-zinc-200 opacity-0 group-hover:opacity-100 transition duration-300">

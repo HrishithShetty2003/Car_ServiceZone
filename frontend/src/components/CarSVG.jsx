@@ -10,7 +10,7 @@
 //  *  - className: string
 //  */
 // export default function CarSVG({ mode = "static", stage = -1, paintColor = "#1F1F22", className = "" }) {
-//   const accent = "#FF5E00";
+//   const accent = "#E61300";
 
 //   // Per-part transforms for the explode cycle. Times keep car together (0-30%), explode (30-60%), reassemble (60-100%).
 //   const cycle = (offset) => ({
@@ -36,8 +36,8 @@
 //           <stop offset="100%" stopColor="#0F0F11" />
 //         </linearGradient>
 //         <linearGradient id="winGrad" x1="0" y1="0" x2="0" y2="1">
-//           <stop offset="0%" stopColor="rgba(255,94,0,0.35)" />
-//           <stop offset="100%" stopColor="rgba(255,94,0,0.05)" />
+//           <stop offset="0%" stopColor="rgba(230, 19, 0,0.35)" />
+//           <stop offset="100%" stopColor="rgba(230, 19, 0,0.05)" />
 //         </linearGradient>
 //         <linearGradient id="shineGrad" x1="0" y1="0" x2="1" y2="0">
 //           <stop offset="0%" stopColor="rgba(255,255,255,0)" />
@@ -96,14 +96,14 @@
 //           d="M 60 215 L 110 175 Q 122 168 140 168 L 280 168 L 290 175 L 290 232 L 70 232 Q 56 232 56 220 Z
 //              M 540 168 L 600 168 L 610 175 L 758 180 Q 770 182 770 196 L 770 218 Q 770 232 758 232 L 540 232 Z"
 //           fill={paintColor}
-//           stroke="rgba(255,94,0,0.18)"
+//           stroke="rgba(230, 19, 0,0.18)"
 //           strokeWidth="1"
 //         />
 //         {/* Door panel */}
 //         <motion.path
 //           d="M 290 168 L 540 168 L 540 232 L 290 232 Z"
 //           fill={paintColor}
-//           stroke="rgba(255,94,0,0.18)"
+//           stroke="rgba(230, 19, 0,0.18)"
 //           strokeWidth="1"
 //         />
 //         {/* Door seam */}
@@ -118,7 +118,7 @@
 //         <path
 //           d="M 280 168 L 332 108 Q 342 98 358 98 L 540 98 Q 556 98 566 108 L 610 168 Z"
 //           fill={paintColor}
-//           stroke="rgba(255,94,0,0.25)"
+//           stroke="rgba(230, 19, 0,0.25)"
 //           strokeWidth="1"
 //         />
 //         {/* Windows */}
@@ -295,7 +295,7 @@ export default function CarSVG({
   paintColor = "#2A2A2D",
   className = "",
 }) {
-  const accent = "#FF5E00";
+  const accent = "#E61300";
   const showAt = (s) => (stage === s ? 1 : 0);
 
   // Shared explode timing so every part separates/reassembles in sync.

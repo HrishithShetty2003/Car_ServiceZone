@@ -6,7 +6,7 @@ import Landing from "@/pages/Landing";
 function App() {
   return (
     <div className="App">
-      <BrowserRouter>
+      <BrowserRouter basename="/Car_ServiceZone"> 
         <Routes>
           <Route path="/" element={<Landing />} />
         </Routes>
@@ -17,7 +17,7 @@ function App() {
         toastOptions={{
           style: {
             background: "#141414",
-            border: "1px solid rgba(255,94,0,0.35)",
+            border: "1px solid rgba(230, 19, 0,0.35)",
             color: "#fff",
           },
         }}

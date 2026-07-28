@@ -22,7 +22,7 @@ const STAGES = [
     label: "Color Restore",
     desc: "Paint correction layer sweeps across — original gloss reborn.",
     services: "Paint Restoration · Touch-Up",
-    color: "#FF5E00",
+    color: "#E61300",
   },
   {
     key: "wax",
@@ -80,13 +80,13 @@ export default function Services() {
           transition={{ duration: 0.6 }}
           className="max-w-3xl"
         >
-          <span className="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#FF5E00]">
+          <span className="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#E61300]">
             The journey
           </span>
           <h2 className="mt-3 font-display text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter uppercase">
             Every car's path
             <br />
-            <span className="text-[#FF5E00]">through Service Zone.</span>
+            <span className="text-[#E61300]">through Service Zone.</span>
           </h2>
           <p className="mt-5 text-zinc-400 text-base md:text-lg max-w-xl">
             One car. Five stages. Scroll down to watch the transformation in real time.
@@ -106,7 +106,7 @@ export default function Services() {
           >
             {/* Stage label overlay */}
             <div className="absolute top-5 left-5 right-5 z-10 flex items-center justify-between">
-              <div className="px-3 py-1.5 rounded-full bg-black/60 backdrop-blur border border-white/10 text-[10px] tracking-[0.18em] uppercase font-bold text-[#FF5E00]">
+              <div className="px-3 py-1.5 rounded-full bg-black/60 backdrop-blur border border-white/10 text-[10px] tracking-[0.18em] uppercase font-bold text-[#E61300]">
                 Stage 0{active + 1} · {STAGES[active].label}
               </div>
               <div className="flex gap-1.5">
@@ -114,7 +114,7 @@ export default function Services() {
                   <span
                     key={i}
                     className={`h-1 rounded-full transition-all duration-500 ${
-                      i === active ? "w-7 bg-[#FF5E00]" : "w-2 bg-white/15"
+                      i === active ? "w-7 bg-[#E61300]" : "w-2 bg-white/15"
                     }`}
                   />
                 ))}
@@ -171,7 +171,7 @@ export default function Services() {
                 <div className="absolute inset-0 flex items-center justify-center p-6">
                   <CarSVG stage={i} paintColor={s.color} className="w-full h-auto" />
                 </div>
-                <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/60 text-[10px] tracking-[0.18em] uppercase font-bold text-[#FF5E00]">
+                <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/60 text-[10px] tracking-[0.18em] uppercase font-bold text-[#E61300]">
                   Stage 0{i + 1}
                 </div>
               </div>
@@ -191,7 +191,7 @@ export default function Services() {
                 <p className="mt-4 text-lg md:text-xl text-zinc-300 max-w-md leading-snug">
                   {s.desc}
                 </p>
-                <div className="mt-5 text-[11px] tracking-[0.18em] uppercase text-[#FF5E00] font-bold">
+                <div className="mt-5 text-[11px] tracking-[0.18em] uppercase text-[#E61300] font-bold">
                   {s.services}
                 </div>
               </motion.div>
@@ -207,7 +207,7 @@ export default function Services() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="mt-8 p-8 md:p-10 rounded-2xl bg-gradient-to-r from-[#FF5E00]/15 to-transparent border border-[#FF5E00]/25 flex flex-col md:flex-row md:items-center justify-between gap-6"
+          className="mt-8 p-8 md:p-10 rounded-2xl bg-gradient-to-r from-[#E61300]/15 to-transparent border border-[#E61300]/25 flex flex-col md:flex-row md:items-center justify-between gap-6"
         >
           <div>
             <div className="font-display text-2xl md:text-3xl font-bold tracking-tight">
@@ -220,7 +220,7 @@ export default function Services() {
           <a
             href="#booking"
             data-testid="journey-cta"
-            className="inline-flex items-center gap-3 px-7 py-4 rounded-full bg-[#FF5E00] hover:bg-[#E65500] text-white text-xs font-bold tracking-[0.14em] uppercase accent-glow transition-colors"
+            className="inline-flex items-center gap-3 px-7 py-4 rounded-full bg-[#E61300] hover:bg-[#C31000] text-white text-xs font-bold tracking-[0.14em] uppercase accent-glow transition-colors"
           >
             Book My Car
           </a>

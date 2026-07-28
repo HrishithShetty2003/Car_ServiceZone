@@ -1,7 +1,8 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Sparkles, CircleDot } from "lucide-react";
-import MuscleCarExplode from "@/components/MuscleCarExplode";
+// import MuscleCarExplode from "@/components/MuscleCarExplode";
 import { useEffect, useState } from "react";
+import CarVideo from "@/assets/Car_Video.mp4";
 
 function useNextSlot() {
   const [slot, setSlot] = useState("Today, 4:00 PM");
@@ -45,7 +46,7 @@ export default function Hero() {
       <div className="absolute inset-0 -z-10 pointer-events-none">
         <div
           className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[900px] h-[900px] rounded-full blur-3xl"
-          style={{ background: "radial-gradient(circle, rgba(255,94,0,0.18) 0%, transparent 60%)" }}
+          style={{ background: "radial-gradient(circle, rgba(230, 19, 0,0.18) 0%, transparent 60%)" }}
         />
         <div
           className="absolute inset-0"
@@ -73,7 +74,7 @@ export default function Hero() {
             className="lg:col-span-6 xl:col-span-7"
           >
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 mb-6">
-              <Sparkles className="w-3.5 h-3.5 text-[#FF5E00]" />
+              <Sparkles className="w-3.5 h-3.5 text-[#E61300]" />
               <span className="text-[11px] font-semibold tracking-[0.18em] uppercase text-zinc-300">
                 Premium Auto Detailing · Mangaluru
               </span>
@@ -82,12 +83,13 @@ export default function Hero() {
             <h1 className="font-display text-5xl sm:text-6xl lg:text-7xl xl:text-[88px] font-extrabold leading-[0.95] tracking-tighter uppercase">
               Your Car,
               <br />
-              <span className="text-[#FF5E00]">Showroom</span> Fresh.
+              <span className="text-[#E61300]">Showroom</span> Fresh.
             </h1>
 
             <p className="mt-6 text-base md:text-lg text-zinc-400 max-w-xl leading-relaxed">
-              From pressure wash to mirror-finish polish — Service Zone delivers
-              obsessive detailing for drivers who refuse to settle. Drop in. Drive out shining.
+              From pressure wash to mirror-finish polish.<br /> Service Zone delivers
+              obsessive detailing for drivers who refuse to settle. <br />
+              <span className="text-[#E61300] font-extrabold">Drop in,</span><span className="font-extrabold  font-display"> Drive out shining!</span>
             </p>
 
             {/* Live slot badge */}
@@ -96,7 +98,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4 }}
-              className="mt-8 inline-flex items-center gap-3 pl-2.5 pr-4 py-2 rounded-full bg-white/[0.04] border border-[#FF5E00]/30 backdrop-blur-sm"
+              className="mt-8 inline-flex items-center gap-3 pl-2.5 pr-4 py-2 rounded-full bg-white/[0.04] border border-[#E61300]/30 backdrop-blur-sm"
             >
               <span className="relative flex h-2.5 w-2.5">
                 <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping" />
@@ -105,7 +107,7 @@ export default function Hero() {
               <span className="text-[11px] font-semibold tracking-[0.16em] uppercase text-zinc-300">
                 Next available slot:
               </span>
-              <span className="text-[11px] font-bold tracking-[0.16em] uppercase text-[#FF5E00]">
+              <span className="text-[11px] font-bold tracking-[0.16em] uppercase text-[#E61300]">
                 {nextSlot}
               </span>
               <span className="hidden sm:inline-flex items-center gap-1 text-[10px] text-zinc-500">
@@ -117,18 +119,12 @@ export default function Hero() {
               <a
                 href="#booking"
                 data-testid="hero-book-cta"
-                className="group inline-flex items-center gap-3 px-7 py-4 rounded-full bg-[#FF5E00] hover:bg-[#E65500] text-white text-xs font-bold tracking-[0.14em] uppercase accent-glow transition-colors"
+                className="group inline-flex items-center gap-3 px-7 py-4 rounded-full bg-[#E61300] hover:bg-[#C31000] text-white text-xs font-bold tracking-[0.14em] uppercase accent-glow transition-colors"
               >
                 Book a Service
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
               </a>
-              <a
-                href="#journey"
-                data-testid="hero-services-cta"
-                className="inline-flex items-center gap-3 px-7 py-4 rounded-full border border-white/15 hover:border-[#FF5E00]/60 text-xs font-bold tracking-[0.14em] uppercase transition-colors"
-              >
-                See the Journey
-              </a>
+    
             </div>
 
             {/* Mini stats */}
@@ -147,7 +143,7 @@ export default function Hero() {
           </motion.div>
 
           {/* RIGHT: realistic muscle-car exploded view */}
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, x: 80 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 1, ease: [0.22, 1, 0.36, 1], delay: 0.2 }}
@@ -160,6 +156,37 @@ export default function Hero() {
               className="w-full max-w-[640px] mx-auto"
             >
               <MuscleCarExplode />
+            </motion.div>
+          </motion.div> */}
+           <motion.div
+            initial={{ opacity: 0, x: 80 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 1, ease: [0.22, 1, 0.36, 1], delay: 0.2 }}
+            className="lg:col-span-6 xl:col-span-5 relative"
+            data-testid="hero-car-animated"
+          >
+            <motion.div
+              animate={{ y: [-6, 6, -6] }}
+              transition={{ duration: 5, ease: "easeInOut", repeat: Infinity }}
+              className="relative w-full max-w-[420px] mx-auto rounded-3xl overflow-hidden border border-white/10 shadow-2xl"
+              style={{ aspectRatio: "1176 / 1762" }}
+            >
+              <video
+                src={CarVideo}
+                autoPlay
+                loop
+                muted
+                playsInline
+                className="w-full h-full object-cover"
+              />
+              {/* subtle gradient to blend the video into the dark background */}
+              <div
+                className="absolute inset-0 pointer-events-none"
+                style={{
+                  background:
+                    "linear-gradient(to top, rgba(10,10,10,0.55) 0%, transparent 35%), radial-gradient(ellipse at center, transparent 55%, rgba(10,10,10,0.5) 100%)",
+                }}
+              />
             </motion.div>
           </motion.div>
         </div>

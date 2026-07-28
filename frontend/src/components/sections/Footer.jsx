@@ -13,28 +13,28 @@ export default function Footer() {
         <div className="grid lg:grid-cols-3 gap-12 mb-16">
           <div>
             <a href="#top" className="font-display text-3xl font-extrabold tracking-tighter">
-              SERVICE<span className="text-[#FF5E00]">ZONE</span>
+              SERVICE<span className="text-[#E61300]">ZONE</span>
             </a>
             <p className="mt-5 text-sm text-zinc-400 max-w-sm leading-relaxed">
               Premium car detailing and care in Mangaluru. Built for drivers who treat
               their car like a part of themselves.
             </p>
-            <div className="mt-6 flex gap-3">
-              <a href="#" data-testid="social-instagram" aria-label="Instagram" className="w-10 h-10 rounded-full border border-white/10 hover:border-[#FF5E00] hover:text-[#FF5E00] flex items-center justify-center transition-colors">
+            {/* <div className="mt-6 flex gap-3">
+              <a href="#" data-testid="social-instagram" aria-label="Instagram" className="w-10 h-10 rounded-full border border-white/10 hover:border-[#E61300] hover:text-[#E61300] flex items-center justify-center transition-colors">
                 <Instagram className="w-4 h-4" />
               </a>
-              <a href="#" data-testid="social-facebook" aria-label="Facebook" className="w-10 h-10 rounded-full border border-white/10 hover:border-[#FF5E00] hover:text-[#FF5E00] flex items-center justify-center transition-colors">
+              <a href="#" data-testid="social-facebook" aria-label="Facebook" className="w-10 h-10 rounded-full border border-white/10 hover:border-[#E61300] hover:text-[#E61300] flex items-center justify-center transition-colors">
                 <Facebook className="w-4 h-4" />
               </a>
-              <a href="#" data-testid="social-youtube" aria-label="YouTube" className="w-10 h-10 rounded-full border border-white/10 hover:border-[#FF5E00] hover:text-[#FF5E00] flex items-center justify-center transition-colors">
+              <a href="#" data-testid="social-youtube" aria-label="YouTube" className="w-10 h-10 rounded-full border border-white/10 hover:border-[#E61300] hover:text-[#E61300] flex items-center justify-center transition-colors">
                 <Youtube className="w-4 h-4" />
               </a>
-            </div>
+            </div> */}
 
             <a
               href="#booking"
               data-testid="footer-book-cta"
-              className="mt-8 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#FF5E00] hover:bg-[#E65500] text-white text-xs font-bold tracking-[0.14em] uppercase accent-glow transition-colors"
+              className="mt-8 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#E61300] hover:bg-[#C31000] text-white text-xs font-bold tracking-[0.14em] uppercase accent-glow transition-colors"
             >
               Book a Service
             </a>
@@ -44,11 +44,11 @@ export default function Footer() {
             <div className="text-[10px] tracking-[0.2em] uppercase text-zinc-500 mb-5">Contact</div>
             <ul className="space-y-4 text-sm">
               <li className="flex gap-3 items-start">
-                <Phone className="w-4 h-4 text-[#FF5E00] mt-0.5 flex-shrink-0" />
-                <a href="tel:09731926958" className="hover:text-[#FF5E00]">097319 26958</a>
+                <Phone className="w-4 h-4 text-[#E61300] mt-0.5 flex-shrink-0" />
+                <a href="tel:09731926958" className="hover:text-[#E61300]">097319 26958</a>
               </li>
               <li className="flex gap-3 items-start">
-                <MapPin className="w-4 h-4 text-[#FF5E00] mt-0.5 flex-shrink-0" />
+                <MapPin className="w-4 h-4 text-[#E61300] mt-0.5 flex-shrink-0" />
                 <span className="text-zinc-300">
                   Service Zone, Boloor, Sulthan Bathery Rd,<br />
                   near Sesma River View, Mangaluru,<br />
@@ -56,8 +56,8 @@ export default function Footer() {
                 </span>
               </li>
               <li className="flex gap-3 items-start">
-                <Mail className="w-4 h-4 text-[#FF5E00] mt-0.5 flex-shrink-0" />
-                <a href="mailto:hello@servicezone.in" className="hover:text-[#FF5E00]">hello@servicezone.in</a>
+                <Mail className="w-4 h-4 text-[#E61300] mt-0.5 flex-shrink-0" />
+                <a href="mailto:hello@servicezone.in" className="hover:text-[#E61300]">serviceZone@Mangaluru.in</a>
               </li>
             </ul>
           </div>

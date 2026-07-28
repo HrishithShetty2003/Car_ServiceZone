@@ -20,7 +20,7 @@ export default function BeforeAfter() {
     <section
       id="quality"
       data-testid="before-after-section"
-      className="relative py-24 md:py-32 border-y border-white/5"
+      className="relative py-20 md:py-32 border-y border-white/5"
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         <motion.div
@@ -31,15 +31,15 @@ export default function BeforeAfter() {
           className="flex items-end justify-between flex-wrap gap-6 mb-10"
         >
           <div>
-            <span className="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#FF5E00]">
-              02 — Proof
+            <span className="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#E61300]">
+              WHAT WE DELIVER
             </span>
             <h2 className="mt-3 font-display text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter uppercase max-w-xl">
-              Slide to see the <span className="text-[#FF5E00]">transformation.</span>
+              Slide to see the <span className="text-[#E61300]">transformation.</span>
             </h2>
           </div>
           <p className="max-w-md text-zinc-400 text-base md:text-lg">
-            Real work, real cars. Drag the handle to compare before and after our full detail package.
+            Real work, real quality🛠️ <br />Drag the handle to compare before and after our full detail package⚡
           </p>
         </motion.div>
 
@@ -85,16 +85,16 @@ export default function BeforeAfter() {
           <span className="absolute top-4 left-4 rounded-full bg-black/60 backdrop-blur border border-white/10 px-3 py-1 text-xs uppercase tracking-[0.1em] text-zinc-200">
             Before
           </span>
-          <span className="absolute top-4 right-4 rounded-full bg-[#FF5E00] text-black px-3 py-1 text-xs font-bold uppercase tracking-[0.1em]">
+          <span className="absolute top-4 right-4 rounded-full bg-[#E61300] text-black px-3 py-1 text-xs font-bold uppercase tracking-[0.1em]">
             After
           </span>
 
           {/* Divider */}
           <div
-            className="absolute inset-y-0 w-[2px] bg-[#FF5E00] shadow-[0_0_16px_rgba(255,94,0,0.7)]"
+            className="absolute inset-y-0 w-[2px] bg-[#E61300] shadow-[0_0_16px_rgba(230, 19, 0,0.7)]"
             style={{ left: `${pos}%` }}
           >
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-12 w-12 rounded-full bg-[#FF5E00] text-black flex items-center justify-center shadow-[0_0_24px_rgba(255,94,0,0.5)] font-bold">
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-12 w-12 rounded-full bg-[#E61300] text-black flex items-center justify-center shadow-[0_0_24px_rgba(230, 19, 0,0.5)] font-bold">
               ⇋
             </div>
           </div>
