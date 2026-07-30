@@ -1,21 +1,25 @@
 {
   "files": {
-    "main.css": "/Car_ServiceZone/static/css/main.22c990d9.css",
-    "main.js": "/Car_ServiceZone/static/js/main.87ad37f5.js",
+    "main.css": "/Car_ServiceZone/static/css/main.53a6283b.css",
+    "main.js": "/Car_ServiceZone/static/js/main.bca5a7a6.js",
     "static/media/Car_Video.mp4": "/Car_ServiceZone/static/media/Car_Video.a8fb7c06e34035169258.mp4",
     "static/media/serviceZoneLogo.png": "/Car_ServiceZone/static/media/serviceZoneLogo.f2901ef211768f0b16f1.png",
     "static/media/before.jpg": "/Car_ServiceZone/static/media/before.dc2fd4675ea97468ce6c.jpg",
+    "static/media/rev2.png": "/Car_ServiceZone/static/media/rev2.afa98c166cc106067a06.png",
     "static/media/gallery-4.jpg": "/Car_ServiceZone/static/media/gallery-4.7de5d6029e4681b4caa0.jpg",
     "static/media/gallery-1.jpg": "/Car_ServiceZone/static/media/gallery-1.4a32e3bd21963c05be90.jpg",
     "static/media/after.jpg": "/Car_ServiceZone/static/media/after.24143a0da3999a796553.jpg",
     "static/media/gallery-3.jpg": "/Car_ServiceZone/static/media/gallery-3.7d6d634ad49fd62f9c47.jpg",
     "static/media/gallery-2.jpg": "/Car_ServiceZone/static/media/gallery-2.ddb5d2a6d47487de57cd.jpg",
+    "static/media/rev3.png": "/Car_ServiceZone/static/media/rev3.f6b9adcad90bfeabf167.png",
+    "static/media/rev1.png": "/Car_ServiceZone/static/media/rev1.554ba30416c3f7198ad6.png",
+    "static/media/rev4.png": "/Car_ServiceZone/static/media/rev4.f509a5370632ebf6f985.png",
     "index.html": "/Car_ServiceZone/index.html",
-    "main.22c990d9.css.map": "/Car_ServiceZone/static/css/main.22c990d9.css.map",
-    "main.87ad37f5.js.map": "/Car_ServiceZone/static/js/main.87ad37f5.js.map"
+    "main.53a6283b.css.map": "/Car_ServiceZone/static/css/main.53a6283b.css.map",
+    "main.bca5a7a6.js.map": "/Car_ServiceZone/static/js/main.bca5a7a6.js.map"
   },
   "entrypoints": [
-    "static/css/main.22c990d9.css",
-    "static/js/main.87ad37f5.js"
+    "static/css/main.53a6283b.css",
+    "static/js/main.bca5a7a6.js"
   ]
 }
