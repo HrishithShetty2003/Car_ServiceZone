@@ -1,18 +1,32 @@
 import { motion } from "framer-motion";
 import {
-  Brush, SprayCan, Sparkles, Droplets, Shield, Wrench, CircleDot, Sofa, Wind,
+  // Brush, SprayCan, Sparkles, Droplets, Shield, Wrench, CircleDot, Sofa, Wind,
+  Wrench,         // Mechanical Repairs
+  CircleDot,// ShieldAlert,    // Body Repair (or Car)
+  Sparkles,       // Vehicle Detailing
+  Droplet,        // Regular Oil Maintenance
+  Shield,         // Car Major Repair
+  Paintbrush,     // Denting & Painting
+  Cpu,            // OBD Scanning
+  Sofa,// Sparkle,        // Interior Car Wash
+  Sun,            // Exterior Polishing
+  Zap,            // Electrical Repairs
+  PlusCircle
 } from "lucide-react";
 
 const SERVICES = [
-  { key: "interior-cleaning", title: "Interior Cleaning", desc: "Dashboard, trims & cabin restored to factory-fresh.", icon: Brush },
-  { key: "pressure-wash", title: "Pressure Wash", desc: "High-pressure jet strips grime, gentle on paint.", icon: SprayCan },
-  { key: "car-polishing", title: "Car Polishing", desc: "Circular pad work for a glass-like mirror finish.", icon: Sparkles },
-  { key: "window-cleaning", title: "Window Cleaning", desc: "Streak-free squeegee finish, crystal clarity restored.", icon: Droplets },
-  { key: "waxing", title: "Car Waxing", desc: "Carnauba seal — rain beads and rolls right off.", icon: Shield },
-  { key: "buff-polish", title: "Spot Polishing", desc: "Buffer-grade scratch smoothing for problem panels.", icon: Wrench },
-  { key: "rim-clean", title: "Rim & Wheel Clean", desc: "Foam, brush and shine between every alloy spoke.", icon: CircleDot },
-  { key: "upholstery", title: "Upholstery Care", desc: "Steam-extraction strips stains from fabric and leather.", icon: Sofa },
-  { key: "vacuuming", title: "Interior Vacuum", desc: "Industrial vacuum reaches every seam and floor mat.", icon: Wind },
+  { key: "mechanical-repairs", title: "Mechanical Repairs", desc: "Comprehensive fixes for brakes, suspension, steering, and vital engine components to ensure a smooth drive.", icon: Wrench },
+  { key: "body-repair", title: "Body Repair", desc: "Structural restoration and collision repair to bring your car’s body back to factory standards.", icon: CircleDot },
+  { key: "vehicle-detailing", title: "Vehicle Detailing", desc: "Deep cleaning and protective treatments inside and out to restore your car to like-new condition.", icon: Sparkles },
+  { key: "regular-oil-maintenance", title: "Regular Oil Maintenance", desc: "Protect your engine and prolong its life with fast, premium oil and filter changes.", icon: Droplet },
+  { key: "car-major-repair", title: "Car Major Repair", desc: "Expert overhaul and restorative repairs for complex engine, transmission, and drivetrain failures.", icon: Shield },
+  { key: "denting-painting", title: "Denting & Painting", desc: "Flawless dent removal and precision color-matched paint restoration to eliminate scratches and dings.", icon: Paintbrush },
+  { key: "obd-scanning", title: "OBD Scanning", desc: "Advanced computer diagnostics to accurately pinpoint dashboard warning lights and hidden issues.", icon: Cpu },
+  { key: "interior-car-wash", title: "Interior Car Wash", desc: "Thorough vacuuming, sanitization, and stain removal to keep your cabin fresh, clean, and hygienic.", icon: Sofa },
+  { key: "exterior-polishing", title: "Exterior Polishing", desc: "High-grade paint correction and deep polishing to give your car a high-gloss, showroom shine.", icon: Sun },
+  { key: "electrical-repairs", title: "Electrical Repairs", desc: "Reliable troubleshooting and repairs for modern wiring, sensors, lights, and electronic systems.", icon: Zap },
+  { key: "extra-fitments", title: "Extra Fitments", desc: "Custom installation of aftermarket accessories, audio systems, safety upgrades, and personal enhancements.", icon: PlusCircle },
+
 ];
 
 function ServiceCard({ svc, index }) {
@@ -39,7 +53,7 @@ function ServiceCard({ svc, index }) {
           <Icon className="w-5 h-5 text-[#E61300]" />
         </div>
         <span className="font-display text-3xl font-bold text-white/10 group-hover:text-[#E61300]/40 transition-colors duration-300">
-          0{index + 1}
+          {index + 1}
         </span>
       </div>
 

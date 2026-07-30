@@ -45,7 +45,7 @@ export default function Footer() {
             <ul className="space-y-4 text-sm">
               <li className="flex gap-3 items-start">
                 <Phone className="w-4 h-4 text-[#E61300] mt-0.5 flex-shrink-0" />
-                <a href="tel:09731926958" className="hover:text-[#E61300]">097319 26958</a>
+                <a href="tel:07483911709" className="hover:text-[#E61300]">074839 11709</a>
               </li>
               <li className="flex gap-3 items-start">
                 <MapPin className="w-4 h-4 text-[#E61300] mt-0.5 flex-shrink-0" />

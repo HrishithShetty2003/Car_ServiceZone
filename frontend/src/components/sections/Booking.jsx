@@ -101,16 +101,16 @@ export default function Booking() {
 
           <p className="mt-5 text-zinc-400 max-w-md">
             Fill in your details and tap the button — we'll open WhatsApp with your
-            booking request ready to send. A real person replies within the hour with a
-            transparent quote and the next available bay at Boloor.
+            booking request ready to send. Our team responds within an hour with a
+            transparent quote and the next available service bay at our center here in Boloor.
           </p>
 
           {/* trust bullets */}
           <ul className="mt-8 space-y-3 text-sm text-zinc-300">
             {[
-              "No spam. No email chains. One WhatsApp thread.",
-              "Reply from our detailing team within the hour.",
-              "Transparent quote before you commit.",
+              "Easy Whatsapp booking request.",
+              "Detailed summary of your booking request before sending forward.",
+              "Our management team responds within an hour.",
             ].map((t) => (
               <li key={t} className="flex items-start gap-3">
                 <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#E61300]/15 text-[#E61300]">
@@ -161,7 +161,7 @@ export default function Booking() {
               </span>
               <div>
                 <p className="text-sm font-semibold text-white">Book via WhatsApp</p>
-                <p className="text-[11px] text-zinc-500">Replies typically within 1 hour</p>
+                {/* <p className="text-[11px] text-zinc-500">Replies typically within 1 hour</p> */}
               </div>
             </div>
             <span className="flex items-center gap-1.5 text-[10px] font-semibold tracking-[0.16em] uppercase text-emerald-400">
