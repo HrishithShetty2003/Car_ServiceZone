@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Car_ServiceZone/static/css/main.22c990d9.css",
-    "main.js": "/Car_ServiceZone/static/js/main.2c7e2db1.js",
+    "main.js": "/Car_ServiceZone/static/js/main.87ad37f5.js",
     "static/media/Car_Video.mp4": "/Car_ServiceZone/static/media/Car_Video.a8fb7c06e34035169258.mp4",
     "static/media/serviceZoneLogo.png": "/Car_ServiceZone/static/media/serviceZoneLogo.f2901ef211768f0b16f1.png",
     "static/media/before.jpg": "/Car_ServiceZone/static/media/before.dc2fd4675ea97468ce6c.jpg",
@@ -12,10 +12,10 @@
     "static/media/gallery-2.jpg": "/Car_ServiceZone/static/media/gallery-2.ddb5d2a6d47487de57cd.jpg",
     "index.html": "/Car_ServiceZone/index.html",
     "main.22c990d9.css.map": "/Car_ServiceZone/static/css/main.22c990d9.css.map",
-    "main.2c7e2db1.js.map": "/Car_ServiceZone/static/js/main.2c7e2db1.js.map"
+    "main.87ad37f5.js.map": "/Car_ServiceZone/static/js/main.87ad37f5.js.map"
   },
   "entrypoints": [
     "static/css/main.22c990d9.css",
-    "static/js/main.2c7e2db1.js"
+    "static/js/main.87ad37f5.js"
   ]
 }
