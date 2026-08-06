@@ -84,7 +84,7 @@ export default function ServicesGrid() {
             The full menu
           </span>
           <h2 className="mt-3 font-display text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter uppercase">
-            Nine services. <br />
+            Eleven services. <br />
             <span className="text-[#E61300]">One obsession.</span>
           </h2>
           <p className="mt-5 text-zinc-400 text-base md:text-lg max-w-xl">

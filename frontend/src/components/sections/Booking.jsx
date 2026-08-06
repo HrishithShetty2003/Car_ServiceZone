@@ -7,15 +7,17 @@ const BUSINESS_PHONE_DISPLAY = "07483911709"; //9731926958
 
 const VEHICLE_TYPES = ["Hatchback", "Sedan", "SUV", "Luxury", "Bike", "Other"];
 const SERVICE_OPTIONS = [
-  "Pressure Car Wash",
-  "Interior Cleaning",
-  "Interior Vacuuming",
-  "Car Polishing",
-  "Car Waxing",
-  "Window Cleaning",
-  "Rim & Wheel Cleaning",
-  "Upholstery Cleaning",
-  "Full Detail Package",
+  "Mechanical Repairs",
+  "Body Repair",
+  "Vehicle Detailing",
+  "Regular Oil Maintenance",
+  "Car Major Repair",
+  "Denting & Painting",
+  "OBD Scanning",
+  "Interior Car Wash",
+  "Exterior Polishing",
+  "Electrical Repairs",
+  "Extra Fitments"
 ];
 
 const INITIAL = {
