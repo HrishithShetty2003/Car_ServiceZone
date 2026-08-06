@@ -60,7 +60,6 @@
     "vaul": "1.1.2",
     "zod": "3.24.4"
   },
-  "homepage": "https://HrishithShetty2003.github.io/Car_ServiceZone",
   "scripts": {
     "start": "craco start",
     "build": "craco build",
